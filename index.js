@@ -26,3 +26,12 @@ function output (r, selectPhi, areaCircumference) {
 }
 
 output(r, selectPhi, areaCircumference)
+
+r = 21
+output(r, selectPhi, areaCircumference)
+
+r = 15
+output(r, selectPhi, areaCircumference)
+
+r = 9
+output(r, selectPhi, areaCircumference)
