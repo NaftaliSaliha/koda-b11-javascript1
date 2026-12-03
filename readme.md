@@ -22,8 +22,13 @@ decision --> |tidak| phi2 --> area --> circumference --> outputArea --> outputCi
 
 ```
 
-# Penjelasan Cara Kerja
+# Penjelasan Cara Kerja Method
 1. Dalam objek circle terdapat key r, phi, area, circumference yang value nya akan digunakan didalam method selectPhi, areaCircumference, dan output
 2. Method selectPhi digunakan untuk menentukan phi berdasarkan value dari key r dalam objek circle dan hasilnya di return ke key phi
 3. Method areaCircumference memanggil selectPhi untuk mendapat phi kemudian menghitung luas dan keliling lingkaran menggunakan value dari key phi dan r, hasilnya di return ke key area dan circumference
 4. Method output memanggil areaCircumference untuk mendapat luas dan keliling kemudian ditampilkan hasilnya dari value key area dan circumference
+
+# Penjelasan Cara Kerja Callback
+1. Fungsi output digunakan untuk menampilkan hasil luas dan keliling lingkaran, untuk memanggil fungsi ini dibutuhkan 3 parameter yaitu parameter jari-jari, selectphi, dan areaCircumference
+2. Fungsi output memanggil areaCircumference yang membutuhkan 2 parameter yaitu jari-jari dan selectPhi
+3. Fungsi areaCircumference memanggil fungsi selectPhi dari parameter

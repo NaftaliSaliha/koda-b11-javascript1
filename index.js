@@ -1,40 +1,28 @@
-const circle = {
-    r : 7,
-    phi : 0,
-    area : 0,
-    circumference : 0,
-    selectPhi : function(){
-    
-        let mod = this.r % 7
+let r = 7
 
-        if (mod == 0) {
-            this.phi = 22/7
-        } else {
-            this.phi = 3.14
-        }
+function selectPhi (r) {
+    let mod = r % 7
 
-        return this.phi
-    },
-    areaCircumference : function() {
-        circle.selectPhi(),
-        this.area = this.phi * this.r * this.r
-        this.circumference = 2 * this.phi * this.r
-        return this.area, this.circumference
-    },
-    output : function() {
-        circle.areaCircumference()
-        console.log("Area:", this.area)
-        console.log("Circumference:", this.circumference)
+    if (mod == 0) {
+        phi = 22/7
+    } else {
+        phi = 3.14
     }
+
+    return phi
 }
 
-circle.output()
+function areaCircumference (r, cb) {
+    let phi = cb(r)
+    let area = phi * r * r
+    let circumference = 2 * phi * r
+    return {area, circumference}
+}
 
-circle.r = 21
-circle.output()
+function output (r, selectPhi, areaCircumference) {
+    let result = areaCircumference(r, selectPhi)
+    console.log("Area:", result.area)
+    console.log("Circumference:", result.circumference)
+}
 
-circle.r = 15
-circle.output()
-
-circle.r = 9
-circle.output()
+output(r, selectPhi, areaCircumference)
