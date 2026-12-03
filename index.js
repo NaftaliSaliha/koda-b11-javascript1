@@ -16,16 +16,17 @@ const circle = {
         return this.phi
     },
     areaCircumference : function() {
+        circle.selectPhi(),
         this.area = this.phi * this.r * this.r
         this.circumference = 2 * this.phi * this.r
         return this.area, this.circumference
     },
     output : function() {
+        circle.areaCircumference()
         console.log("Area:", this.area)
         console.log("Circumference:", this.circumference)
     }
 }
 
-circle.selectPhi()
-circle.areaCircumference()
+circle.r = 21
 circle.output()
