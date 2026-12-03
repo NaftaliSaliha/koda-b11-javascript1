@@ -21,3 +21,9 @@ decision --> |ya| phi1 --> area
 decision --> |tidak| phi2 --> area --> circumference --> outputArea --> outputCircumference --> stop
 
 ```
+
+# Penjelasan Cara Kerja
+1. Dalam objek circle terdapat key r, phi, area, circumference yang value nya akan digunakan didalam method selectPhi, areaCircumference, dan output
+2. Method selectPhi digunakan untuk menentukan phi berdasarkan value dari key r dalam objek circle
+3. Method areaCircumference digunakan untuk menghitung luas dan keliling lingkaran menggunakan value dari key phi dan r, hasilnya di return ke key area dan circumference
+4. Method output digunakan untuk menampilkan hasil luas dan keliling yang dari key area dan circumference
