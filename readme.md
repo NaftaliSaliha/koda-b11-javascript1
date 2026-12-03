@@ -1,4 +1,4 @@
-# Menghitung Luas dan Keliling Lingkaran
+# Flowchart Area and Circumference Calculation
 
 ```mermaid
 
@@ -10,14 +10,14 @@ process@{ shape: rect, label: "mod = r % 7"}
 decision@{ shape: diamond, label: "mod == 0" }
 phi1@{ shape: rect, label: "phi = 22/7"}
 phi2@{ shape: rect, label: "phi = 3,14"}
-luas@{ shape: rect, label: "luas = phi * r * r"}
-keliling@{ shape: rect, label: "keliling = 2 * phi * r"}
-oluas@{ shape: "lean-r", label: "luas"}
-okeliling@{ shape: "lean-r", label: "keliling"}
+area@{ shape: rect, label: "area = phi * r * r"}
+circumference@{ shape: rect, label: "circumference = 2 * phi * r"}
+outputArea@{ shape: "lean-r", label: "area"}
+outputCircumference@{ shape: "lean-r", label: "circumference"}
 stop@{ shape: framed-circle, label: "Stop" }
 
 start --> r --> process --> decision
-decision --> |ya| phi1 --> luas
-decision --> |tidak| phi2 --> luas --> keliling --> oluas --> okeliling --> stop
+decision --> |ya| phi1 --> area
+decision --> |tidak| phi2 --> area --> circumference --> outputArea --> outputCircumference --> stop
 
 ```
