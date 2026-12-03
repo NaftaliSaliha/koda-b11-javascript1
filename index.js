@@ -28,5 +28,13 @@ const circle = {
     }
 }
 
+circle.output()
+
 circle.r = 21
+circle.output()
+
+circle.r = 15
+circle.output()
+
+circle.r = 9
 circle.output()
